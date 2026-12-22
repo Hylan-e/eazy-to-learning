@@ -7,7 +7,7 @@
 ## 安装（DSH）
 
 ```powershell
-git clone https://github.com/Hylan-e/eazy_to_eearning-.git
+git clone https://github.com/Hylan-e/eazy-to-learning-.git
 cd teaching-skill
 Copy-Item .\teaching-skill\skills\teaching -Destination $env:USERPROFILE\.agents\skills\ -Recurse -Force
 
