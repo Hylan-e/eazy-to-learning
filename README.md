@@ -7,9 +7,9 @@
 ## 安装（DSH）
 
 ```powershell
-git clone https://github.com/<your-name>/teaching-skill.git
+git clone https://github.com/Hylan-e/eazy_to_eearning-.git
+cd teaching-skill
 Copy-Item .\teaching-skill\skills\teaching -Destination $env:USERPROFILE\.agents\skills\ -Recurse -Force
-```
 
 安装后技能目录为 `~/.agents/skills/teaching/SKILL.md`。新会话即可加载。
 
