@@ -7,10 +7,10 @@
 ## 安装（DSH）
 
 ```powershell
-git clone https://github.com/Hylan-e/eazy-to-learning-.git
-cd teaching-skill
-Copy-Item .\teaching-skill\skills\teaching -Destination $env:USERPROFILE\.agents\skills\ -Recurse -Force
-
+git clone https://github.com/Hylan-e/eazy-to-learning.git
+cd eazy-to-learning
+New-Item -ItemType Directory -Force -Path "$env:USERPROFILE\.agents\skills" | Out-Null
+Copy-Item .\skills\teaching -Destination "$env:USERPROFILE\.agents\skills\" -Recurse -Force
 安装后技能目录为 `~/.agents/skills/teaching/SKILL.md`。新会话即可加载。
 
 ## 仓库结构
