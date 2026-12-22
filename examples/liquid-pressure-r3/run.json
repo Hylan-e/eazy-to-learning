@@ -1,0 +1,14 @@
+{
+  "case": "liquid-pressure-r3",
+  "title": "液体压强 · R3 教学样本",
+  "created": "2026-12-22",
+  "status": "technical-review-minor-clarifications",
+  "skill": "~/.agents/skills/teaching/SKILL.md",
+  "skill_sha256": "7021D767DE595A703830E3439A42B8FF037E63B1DE6BAE79FF3B8921EE9CC9A5",
+  "assets": ["assets/liquid-column.png","assets/layered-liquid.png","assets/pressure-vs-force.png"],
+  "figure_script": "make_liquid_figures.py",
+  "examples": {"A": {"rho":1000,"h":2.0,"g":9.8,"p_atm_kPa":101.3,"p_g_kPa":19.6,"p_abs_kPa":120.9},
+               "B": {"rho1":850,"h1":0.80,"rho2":1000,"h2":1.20,"g":9.8,"dp_Pa":18424}},
+  "notes": "所有数值为例题给定值；g=9.8 m/s² 为示例用值（工程也用 9.81 / 10）",
+  "not_modified": ["SKILL.md","FREEZE.md","gear-meshing-r2","canny 案例","figkit","plugins"]
+}

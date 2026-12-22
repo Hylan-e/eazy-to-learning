@@ -1,0 +1,14 @@
+{
+  "case": "plc-stepper-r4",
+  "title": "PLC 与步进电机控制 · R4 教学样本",
+  "created": "2026-12-22",
+  "status": "self-reviewed-pending-independent-review",
+  "skill": "~/.agents/skills/teaching/SKILL.md",
+  "skill_sha256": "7021D767DE595A703830E3439A42B8FF037E63B1DE6BAE79FF3B8921EE9CC9A5",
+  "assets": ["assets/plc-scan-cycle.png","assets/plc-stepper-system.png","assets/pulse-timing.png"],
+  "figure_script": "make_plc_stepper_figures.py",
+  "examples": {"1": {"theta_s_deg":1.8,"microstep":16,"pulses_per_rev":3200,"N":4800,"lead_mm":5,"s_mm":7.5},
+               "2": {"f_Hz":3200,"rpm":60,"lead_mm":5,"v_mm_s":5}},
+  "notes": "全部数值为例题给定值；最高脉冲频率等按 PLC/驱动器手册，不写通用常数",
+  "not_modified": ["SKILL.md","FREEZE.md","gear-meshing-r2","liquid-pressure-r3","canny","figkit","plugins"]
+}
